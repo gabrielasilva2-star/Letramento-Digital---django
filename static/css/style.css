@@ -1,0 +1,224 @@
+:root{
+  --primary: #55215f;
+  --secondary: #7c3a89;
+  --bg: #f9f7fb;
+  --text: #222;
+}
+
+/* RESET BÁSICO */
+*{
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+  background:var(--bg);
+  color:var(--text);
+  margin:0;
+}
+
+/* NAVBAR */
+.bg-roxo{
+  background:var(--primary)!important;
+}
+
+.navbar-brand{
+  font-weight:700;
+  letter-spacing:0.5px;
+}
+
+/* BANNER PRINCIPAL */
+.banner{
+  background: linear-gradient(
+    135deg,
+    rgba(85,33,95,.95),
+    rgba(124,58,137,.95)
+  );
+  color:white;
+  padding:90px 20px;
+  background-size:cover;
+  background-position:center;
+  border-bottom-left-radius:18px;
+  border-bottom-right-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.banner h1{
+  margin-bottom:16px;
+}
+
+.banner p{
+  max-width:820px;
+  margin:0 auto;
+}
+
+/* CONTAINER MENOR */
+.container-small{
+  max-width:1100px;
+  margin:0 auto;
+}
+
+/* BOTÕES */
+.btn-primary-custom{
+  background:var(--primary);
+  border:none;
+  color:white;
+}
+
+.btn-primary-custom:hover{
+  background:var(--secondary);
+}
+
+/* CARDS */
+.card{
+  border:none;
+}
+
+.card-rounded{
+  border-radius:14px;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+
+.card-rounded:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 24px rgba(0,0,0,.12);
+}
+
+.card-img-top{
+  height:180px;
+  object-fit:cover;
+  border-top-left-radius:14px;
+  border-top-right-radius:14px;
+}
+
+/* SEÇÕES */
+section h2{
+  margin-bottom:18px;
+}
+
+section ul{
+  padding-left:18px;
+}
+
+/* NÚMEROS / DESTAQUES */
+.bg-light{
+  background:#ffffff!important;
+}
+
+/* BOTÃO DE AJUDA */
+.help-btn{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  width:62px;
+  height:62px;
+  background:var(--secondary);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-weight:700;
+  font-size:22px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.15);
+  z-index:2000;
+  text-decoration:none;
+}
+
+/* FOOTER */
+.footer{
+  background:#fff;
+  border-top:1px solid #eee;
+  padding:28px 0;
+  margin-top:60px;
+}
+
+/* LOGO */
+.logo-small{
+  height:38px;
+}
+
+/* CTA DO HEADER */
+.header-cta{
+  display:inline-block;
+  margin-top:22px;
+}
+
+/* RESPONSIVO */
+@media (max-width:768px){
+  .banner{
+    padding:55px 15px;
+  }
+
+  .banner h1{
+    font-size:28px;
+  }
+
+  .help-btn{
+    width:52px;
+    height:52px;
+    font-size:18px;
+  }
+
+  /* ANIMAÇÃO DE APARECER AO ROLAR */
+  .reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all .8s ease;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* ===== CONTADORES ===== */
+.counter-box{
+  background:#fff;
+  border-radius:14px;
+  padding:28px;
+  text-align:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+  transition:transform .3s ease;
+}
+
+.counter-box:hover{
+  transform:translateY(-6px);
+}
+
+.counter-number{
+  font-size:38px;
+  font-weight:800;
+  color:var(--primary);
+}
+
+.counter-label{
+  font-size:14px;
+  color:#555;
+  margin-top:4px;
+}
+
+/* ===== HOVER AVANÇADO NOS CARDS ===== */
+.card{
+  transition:all .35s ease;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 14px 30px rgba(0,0,0,.15);
+}
+
+/* ===== SCROLL REVEAL ===== */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all .8s ease;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+}
+

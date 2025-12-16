@@ -1,0 +1,127 @@
+{% extends 'base.html' %}
+{% block title %}Página Inicial{% endblock %}
+
+{% block content %}
+
+<header class="banner text-center reveal">
+  <div class="container container-small">
+    <h1 class="display-5 fw-bold">Projeto Letramento Digital</h1>
+    <p class="lead mt-3">
+      Capacitação em competências digitais para estudantes das escolas públicas de Petrolina-PE.
+    </p>
+    <div class="header-cta">
+      <a href="{% url 'atividades' %}" class="btn btn-light btn-lg me-2">Ver Oficinas</a>
+      <a href="{% url 'login' %}" class="btn btn-outline-light btn-lg">Área do Aluno</a>
+    </div>
+  </div>
+</header>
+
+<section class="container py-5 reveal">
+  <div class="row g-4 text-center">
+
+    <div class="col-md-4">
+      <div class="counter-box">
+        <div class="counter-number" data-target="450">0</div>
+        <div class="counter-label">Alunos Atendidos</div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="counter-box">
+        <div class="counter-number" data-target="32">0</div>
+        <div class="counter-label">Oficinas Realizadas</div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="counter-box">
+        <div class="counter-number" data-target="380">0</div>
+        <div class="counter-label">Certificados Emitidos</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<main class="container py-5">
+
+  <section id="sobre" class="row g-4 align-items-center reveal">
+    
+    <div class="col-md-6">
+      <h2 style="color:var(--primary)">Sobre o Projeto</h2>
+      <p>
+        O Projeto Letramento Digital promove inclusão e cidadania digital por meio
+        de oficinas, palestras e materiais educativos.
+      </p>
+      <ul>
+        <li>Oficinas práticas e acessíveis</li>
+        <li>Certificação gratuita</li>
+        <li>Introdução à Inteligência Artificial</li>
+      </ul>
+    </div>
+
+    <div class="col-md-6">
+      <div class="card card-rounded shadow-sm p-4">
+        <h5 style="color:var(--primary)">🎯 Objetivo</h5>
+        <p class="mb-0">
+          Reduzir desigualdades digitais e fortalecer competências tecnológicas
+          em estudantes da rede pública.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="row g-4 mt-5 text-center reveal">
+    <h2 style="color:var(--primary)">Como funciona?</h2>
+
+    <div class="col-md-4">
+      <div class="card card-rounded shadow-sm p-4">
+        <h5>📘 Inscrição</h5>
+        <p>Cadastro gratuito para estudantes.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card card-rounded shadow-sm p-4">
+        <h5>💻 Oficinas</h5>
+        <p>Aulas práticas, dinâmicas e inclusivas.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card card-rounded shadow-sm p-4">
+        <h5>📜 Certificado</h5>
+        <p>Certificação ao final das atividades.</p>
+      </div>
+    </div>
+  </section>
+
+   <section class="row text-center mt-5 py-4 bg-light rounded reveal">
+    <div class="col-md-3">
+      <h2 style="color:var(--primary)">+300</h2>
+      <p>Alunos</p>
+    </div>
+    <div class="col-md-3">
+      <h2 style="color:var(--primary)">15</h2>
+      <p>Oficinas</p>
+    </div>
+    <div class="col-md-3">
+      <h2 style="color:var(--primary)">10</h2>
+      <p>Escolas</p>
+    </div>
+    <div class="col-md-3">
+      <h2 style="color:var(--primary)">100%</h2>
+      <p>Gratuito</p>
+    </div>
+  </section>
+
+  <section class="text-center mt-5 p-5 bg-roxo text-white rounded reveal">
+    <h2>Quer participar?</h2>
+    <p>Inscreva-se e acompanhe nossas atividades.</p>
+    <a href="{% url 'atividades' %}" class="btn btn-light btn-lg">Ver Oficinas</a>
+  </section>
+
+</main>
+
+{% endblock %}
